@@ -1,0 +1,7 @@
+# dsh-cx-helper bundle patch
+# 学习通刷课助手：在 DSH 中注册 5 个工具（cx_prepare / cx_status / cx_start / cx_stop / cx_check_login）
+# 安装：把本包准备好后，在 DSH「插件 → 添加插件」里选择本地包目录/zip，或用
+#   dsh plugin --profile web add link:<本目录绝对路径>
+- insert:
+    - id: dsh-cx-helper
+      name: dsh-cx-helper

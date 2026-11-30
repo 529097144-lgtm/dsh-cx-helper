@@ -1,0 +1,10 @@
+﻿node_modules/
+__pycache__/
+*.pyc
+config.json
+*.log
+state.json
+chapters_raw.json.bak
+shots/
+edge-profile/
+.DS_Store

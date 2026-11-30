@@ -1,0 +1,14 @@
+﻿{
+  "pythonPath": "python",
+  "edgePath": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "cdpPort": 9222,
+  "courseId": "",
+  "clazzid": "",
+  "enc": "",
+  "cpi": "",
+  "checkChapterId": "",
+  "courseHomeUrl": "",
+  "llmBase": "https://api.deepseek.com/v1",
+  "llmModel": "deepseek-chat",
+  "llmKey": ""
+}
